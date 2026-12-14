@@ -156,21 +156,6 @@ section {
     color: var(--primary-text);
 }
 
-#experience > h3 {
-    background: var(--card-bg);
-    padding: var(--standard-gap);
-    border-radius: 10px 10px 0 0;
-    margin-bottom: 0;
-    border-bottom: 3px solid var(--border-color);
-    padding-bottom: 8px;
-}
-
-#experience > h3 + p {
-    background: var(--card-bg);
-    padding: var(--standard-gap);
-    border-radius: 0 0 10px 10px;
-    margin-top: 0;
-}
 
 #contact {
     background: var(--card-bg);
@@ -274,11 +259,6 @@ footer p {
 }
 
 /* AI Assitance End */
-#papers .papers {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--standard-gap);
-}
 
 
 #experience article,

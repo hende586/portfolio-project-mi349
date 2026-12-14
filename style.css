@@ -255,6 +255,24 @@ footer p {
     border: 0;
     background: var(--card-bg);
 }
+
+.pdf-link {
+    display: inline-block;
+    margin-bottom: var(--standard-gap);
+    padding: 10px 14px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--button-bg);
+    color: var(--primary-text);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.pdf-link:focus-visible {
+    outline: 3px solid var(--primary-text);
+    outline-offset: 3px;
+}
+
 /* AI Assitance End */
 #papers .papers {
     display: grid;
@@ -286,6 +304,13 @@ footer p {
 #theme-toggle:hover {
     background: var(--accent-color);
     color: var(--primary-text);
+}
+
+@media (max-width: 599px) {
+    .case-card iframe,
+    .research-card iframe {
+        display: none;
+    }
 }
 
 @media (min-width: 600px) {
